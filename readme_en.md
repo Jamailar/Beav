@@ -33,9 +33,17 @@
 
 > RedBox is now **Beav**. Existing local data and workspaces are unaffected.
 
-**Beav (formerly RedBox) is a free AI social media content tool.** In one desktop app you can find topics, save content from accounts you learn from, write captions, generate covers and images, edit short videos and package ready-to-post content for TikTok, Instagram, YouTube, Facebook, X, LinkedIn, Threads, Pinterest, RedNote (Xiaohongshu), Douyin, WeChat and more than 20 platforms. It is built for solo creators, brands, agencies and global sellers. Beav has been maintained continuously since June 2025, with 100+ public releases on GitHub.
+## Make your first draft in Beav 3.0
 
-Download the current version [free from the official site](https://getbeav.com/en/download). This repository contains the Beav 2.6.0 desktop and browser extension source code and its development history. See the [source guide](desktop/README.md) for build instructions.
+[Download Beav](https://getbeav.com/en/download) · [Read the guide](https://getbeav.com/en/docs) · [Release notes](https://github.com/Jamailar/Beav/releases)
+
+1. **Create a space.** Share a profile link or describe your audience. The assistant can build your account profile in the background. To try editing first, open the camping postcard on the welcome screen.
+2. **Give the assistant a brief.** Attach your photos or notes and name the platform and audience.
+3. **Review the draft.** Check names, prices and first-hand claims. Pick the images, ask for edits in the same conversation, then export the files and publish them yourself.
+
+> Use these six camping photos to write an Instagram carousel for parents planning their first overnight trip with kids. Group them into setup, dinner and keeping warm. Leave prices blank unless I supplied them.
+
+The public source snapshot is version 2.6.0. Use the installers for 3.0 or see the [source guide](desktop/README.md) to build the older version.
 
 ## Is Beav free?
 
@@ -87,7 +95,7 @@ Each of these tools goes deeper than Beav in its own area. Beav's value is conne
 | --- | --- |
 | Great posts spotted on your phone get bookmarked and are gone by the time you sit at your computer | Paste share links on your phone to save them straight into your **computer's Knowledge base**. Videos are downloaded and transcribed, and can be **broken down automatically** into topic, structure, shots and timed script |
 | You check competitor accounts every day and forget what you saw | **Subscribe to creators**: new posts sync into your library every day |
-| Every morning starts with "what should I post today?" | A **daily operations report** and plan at 09:00, plus a **Trends** page that scores hot topics against your account |
+| Every morning starts with "what should I post today?" | A daily topic automation you configure, plus a **Trends** page that scores hot topics against your account |
 | General-purpose AI doesn't sound like you | Each account gets its own **space** with long-term memory of positioning, audience, voice, preferences and past posts |
 | Writing, covers, video editing and captions live in different apps | Write, generate images from **templates**, cut talking-head videos with the **editor**, add captions, animations and AI voice-over, all from one conversation |
 | Shuffling images and copy between computer and phone before posting | Drafts become per-platform **publishing packages**, go onto the **content calendar**, and can be picked up on your phone with a QR code |
@@ -125,34 +133,19 @@ Ideas show up while scrolling on your phone, the work happens on your computer, 
   </tr>
 </table>
 
-## Open Home and know what to do today
+## Pick up where you left off
 
-- **Session board:** AI works in the background; you only watch three columns. *Needs you* holds questions the agent stopped to ask, *To review* holds finished work waiting for your sign-off, and *In progress* shows what is still running. Click a card to keep chatting in a drawer without leaving Home.
-- **Content schedule:** see what goes out this week, what is still a draft and what is overdue. Switch between month, week and year views, drag to reschedule, and use holidays shown on the calendar for timely topics.
-- **Mini apps:** built-in tools and the custom tools you asked the AI to build, one click away.
+Save a trend to your topic pool. Reopen its card to continue with the linked conversation and draft. Bind a template to the topic if you already know the structure you want.
 
-<p align="center">
-  <img src="./images/readme/home.jpg" alt="Beav Home: mini apps, session board and weekly content schedule" width="100%">
-</p>
-
-<table>
-  <tr>
-    <td width="50%"><img src="./images/readme/calendar-month.jpg" alt="Content schedule month view"></td>
-    <td width="50%"><img src="./images/readme/home-drawer.jpg" alt="Continue a session in the Home drawer"></td>
-  </tr>
-  <tr>
-    <td align="center">Month view with status and daily outputs</td>
-    <td align="center">Review and continue a session in the side drawer</td>
-  </tr>
-</table>
-
-## Find topics that fit your account
-
-- **Daily report:** every day at 09:00, a plan and a list of findings matched to your account, each with source links and a one-click "start creating".
-- **Trends:** *For my account* scores trending topics by fit and shows where each one ranks on each platform, next to the hot lists of Xiaohongshu, Douyin, Bilibili, Weibo, Zhihu, Baidu and Toutiao. Discuss a trend with the AI or save it to your topic pool.
+| Goal | What to do |
+| --- | --- |
+| Cut a travel vlog | Choose Vlog in Create and import clips and photos. Review the sequence, swap one shot or time cuts to the music. |
+| Reuse a video structure | Preview the main story and cutaways on separate rows in the video breakdown. Check the cuts and save a template. |
+| Plan next week’s posts | Tell the assistant when to run, what sources to use and what to deliver. Review the automation, confirm it and run a test. |
+| Check a finished task | Open the work history to see progress, outputs and credits charged. |
 
 <p align="center">
-  <img src="./images/readme/hotspots.jpg" alt="Trends: topics for my account and platform hot lists" width="100%">
+  <img src="./images/readme/hotspots.jpg" alt="Review trends for your account across platforms" width="100%">
 </p>
 
 ## Write with an AI that knows your account
@@ -245,24 +238,17 @@ Prefer Beav as an AI-powered source library only? Switch to **Library mode** fro
 
 ## Who it is for
 
-- **Solo creators running one account:** one space per account; save posts from your phone as you scroll and let them be broken down automatically, read the report and trends, write and design in conversation, schedule, and pick up on your phone. Beav remembers your positioning, voice and past posts so topics don't repeat.
+- **Solo creators running one account:** one space per account; save posts from your phone as you scroll and let them be broken down automatically, review trends, write and design in conversation, schedule, and pick up on your phone. Beav remembers your positioning, voice and past posts so topics don't repeat.
 - **Talking-head and knowledge video creators:** break down winners in your niche, write the script, record, and let the smart cut remove filler before adding captions, highlights and animations.
 - **Xiaohongshu and WeChat writers:** subscribe to benchmark accounts, turn frequent comment questions into topics, produce covers and carousels from templates, and send WeChat drafts directly.
-- **Multi-account operators and small teams:** separate spaces keep sources, memory and manuscripts apart; switch with ⌥⌘1–9 and let scheduled tasks (weekly reports, topic radars) run on the calendar.
+- **Multi-account operators and small teams:** separate spaces keep sources, memory and manuscripts apart; switch with ⌥⌘1–9 and set up automations for weekly reviews and daily topics.
 - **Codex / Claude Code users:** use Library mode and *Connect Agent* so your own AI can use Beav's sources and write back finished work.
 - **Server deployment:** the Linux server edition is accessible from a browser, ideal for an always-on machine running syncs and scheduled tasks.
 
-## Quick start
+## Connect your tools
 
-1. Install Beav from the [download page](https://beav.pro/download) (macOS / Windows / Linux).
-2. Create a **space** for your account or brand and paste your profile link so the AI can set up positioning and memory in a conversation.
-3. Open `Settings → AI` to use the official AI service or configure your own model provider.
-4. Save a few benchmark posts or subscribe to a few creators. For one-click web capture, get the Chrome / Edge extension from the [latest Release](https://github.com/Jamailar/Beav/releases/latest).
-5. Pick a direction from the report, trends or topic pool and describe your goal in a new conversation.
-
-Not sure where something is? Ask Beav in a conversation; it checks the built-in user guide for your version.
-
-> Some new features ship gradually; the installer you have may differ from this page. See the [changelog](./CHANGELOG.md) for details.
+- For one-click capture, get the Chrome or Edge extension from the [latest release](https://github.com/Jamailar/Beav/releases/latest) and follow the [setup guide](https://getbeav.com/en/docs/browser-extension/install).
+- To use your own model, check your plan and provider settings first. Ask the assistant for directions specific to your installed version.
 
 ## Trust and boundaries
 
