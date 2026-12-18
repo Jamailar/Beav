@@ -1,3 +1,7 @@
+| 合作伙伴 |
+| :---: |
+| [![AdsPower 指纹浏览器](./images/adspower.jpg)](https://www.adspower.net/share/ASzipe)<br>**AdsPower 指纹浏览器**为每个账号创建独立的浏览器环境，实现“一窗口一账号一 IP”，有效降低封号风险。<br>[注册 AdsPower](https://www.adspower.net/share/ASzipe) 即获周卡会员，购买环境时输入优惠码 **BeavADS** 享折上折。 |
+
 <p align="center">
   <img src="./images/beav-icon.png" alt="Beav" width="88">
 </p>
@@ -361,11 +365,3 @@ Beav 的公开源码版本为 **2.6.0**，包含基于 **Tauri + Rust** 的桌�
 ## 友情链接
 
 - [Linux.do](https://linux.do/)
-
-## 合作伙伴
-
-[![AdsPower 指纹浏览器](./images/adspower.jpg)](https://www.adspower.net/share/ASzipe)
-
-**AdsPower 指纹浏览器**为每个账号创建独立的浏览器环境，实现“一窗口一账号一 IP”，有效降低封号风险。
-
-[注册 AdsPower](https://www.adspower.net/share/ASzipe) 即获周卡会员，购买环境时输入优惠码 **BeavADS** 享折上折。
