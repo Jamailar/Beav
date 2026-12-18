@@ -1,7 +1,3 @@
-| 合作伙伴 |
-| :---: |
-| [![AdsPower 指纹浏览器](./images/adspower.jpg)](https://www.adspower.net/share/ASzipe)<br>**AdsPower 指纹浏览器**为每个账号创建独立的浏览器环境，实现“一窗口一账号一 IP”，有效降低封号风险。<br>[注册 AdsPower](https://www.adspower.net/share/ASzipe) 即获周卡会员，购买环境时输入优惠码 **BeavADS** 享折上折。 |
-
 <p align="center">
   <img src="./images/beav-icon.png" alt="Beav" width="88">
 </p>
@@ -14,7 +10,7 @@
 
 <p align="center">
   <!-- maintenance-days:start -->
-  <img src="https://img.shields.io/badge/%E8%87%AA%202025%20%E5%B9%B4%206%20%E6%9C%88%E8%B5%B7-%E5%B7%B2%E6%8C%81%E7%BB%AD%E7%BB%B4%E6%8A%A4%20565%20%E5%A4%A9-EA580C?style=flat-square&amp;labelColor=9A3412" alt="本项目自 2025 年 6 月起，已持续维护 565 天">
+  <img src="https://img.shields.io/badge/%E8%87%AA%202025%20%E5%B9%B4%206%20%E6%9C%88%E8%B5%B7-%E5%B7%B2%E6%8C%81%E7%BB%AD%E7%BB%B4%E6%8A%A4%20566%20%E5%A4%A9-EA580C?style=flat-square&amp;labelColor=9A3412" alt="本项目自 2025 年 6 月起，已持续维护 566 天">
   <!-- maintenance-days:end -->
 </p>
 
@@ -151,23 +147,6 @@ Beav 不是又一个聊天框，而是一个为内容创作者准备的、会越
     <td align="center">电脑做完：扫码到手机，保存原图、复制文案去发布</td>
   </tr>
 </table>
-
-## Bot 助理：让它接着跟进一段对话
-
-和 AI 聊了十几条杭州散步路线，想把它们做成一篇亲子出游攻略？在对话里点「交给助理」，选一个 Bot，补一句要求就行。它能查看当前空间里的这段对话和关联资料，你可以直接说：
-
-> 从刚才讨论的路线里选出三条适合带孩子走的，标出沿途能休息的地方。
-
-<table>
-  <tr>
-    <td width="50%"><img src="./images/readme/bot-create.png" alt="创建新 Bot，给选题搭档设定一句话职责"></td>
-    <td width="50%"><img src="./images/readme/bot-follow.png" alt="在交给助理窗口选择选题搭档，补充亲子路线筛选要求并开始跟进"></td>
-  </tr>
-</table>
-
-- **直接用主助理**。点侧栏顶部的头像就能开聊。一个 Bot 也能同时跟进多项工作。要改其中一篇，带上稿件标题就能接着改。
-- **按分工添加 Bot**。点侧栏搜索旁的「＋」，给新助理起个名字，写一句职责。比如让「选题搭档」筛路线，再让「文案编辑」写成攻略。
-- **把每周要做的事交给它**。在 Bot 的「自动化」里点「创建自动化」，写下「每周四晚 8 点，从本周收藏里挑三个适合周末出游的选题」。核对时间和要求，确认启用后，按时到对话里看结果。
 
 ## 从一条选题继续做
 
