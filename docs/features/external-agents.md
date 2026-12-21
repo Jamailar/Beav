@@ -7,9 +7,11 @@ Beav 不只自己用 AI，也可以当作其他 AI 工具的「创作者数据�
 ## 接入 Agent
 
 - 入口：账号菜单或素材库模式侧栏左下角的「接入 Agent」，右侧数字是已连上的 Agent 数量。
-- Codex 和 WorkBuddy 可以一键写入 MCP 配置，也可以在同一页复制安装指引，安装含 Beav Creator Skill 的插件。安装后在 Codex 新任务或重新加载插件的 WorkBuddy 对话中调用 `creator_status`、`workspace_list` 和 `creator_tools`。
+- 选「ChatGPT 桌面版 / Codex」，点「连接并打开」。本地新对话会预填一条查询素材的消息，点发送就能试用。同一台电脑上使用同一份 Codex 配置的客户端共用连接。网页版需单独接入。
+- 在「我的作品」中右击一篇有独立稿件 ID 的稿件，选择「在 ChatGPT / Codex 继续创作」。新对话带上空间和稿件引用，发送前可以编辑。
+- 选 WorkBuddy，点「一键连接」，在新对话里使用。正式版 Beav 也会准备本机市场连接器的启动配置。已装连接器时可在 WorkBuddy 中重新连接。手动安装插件的步骤收在「其他接入方式」中。
 - 支持 `extension prepare deepseek` 的桌面版增加 DeepSeek Harness 分页。在目标 Harness 的 Plugins → Add plugin 中选择准备命令返回的本地 `bundlePath`，加载后即可使用以 `mcp__beav__` 开头的工具。Claude Code、Claude 桌面版、Cursor 和「其他」保留各自的配置步骤。
-- 状态：「已连接」（本次启动后调用过）或「已授权，等待第一次调用」。
+- 右侧显示授权、端口和最近访问情况。配置失效时可以重新连接。用 `creator_status` 检查网关是否就绪，确认连接无需先读取创作档案。
 - 外部 Agent 和 Beav 共享记忆和创作偏好；它写好的稿件、打包的素材可以回写到 Beav 的我的作品和素材库。
 - 两条通道：Agent 通过 MCP 直接操作数据和工具；你通过本机网页查看、审批和编辑。外部 Agent 不靠点网页或看截图判断任务完成。
 
