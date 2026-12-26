@@ -1753,6 +1753,25 @@ function applyPersistedRuntimeEventsToMessages(
   return next;
 }
 
+const SELECTED_CHAT_MODEL_KEY_STORAGE = 'beav.chat.selectedChatModelKey';
+
+function loadPersistedChatModelKey(): string {
+  try {
+    return window.localStorage.getItem(SELECTED_CHAT_MODEL_KEY_STORAGE) || '';
+  } catch {
+    return '';
+  }
+}
+
+function persistChatModelKey(key: string): void {
+  try {
+    if (key) window.localStorage.setItem(SELECTED_CHAT_MODEL_KEY_STORAGE, key);
+    else window.localStorage.removeItem(SELECTED_CHAT_MODEL_KEY_STORAGE);
+  } catch {
+    // localStorage may be unavailable; selection still lives in component state
+  }
+}
+
 export function Chat({
   isActive = true,
   onExecutionStateChange,
@@ -1883,14 +1902,14 @@ export function Chat({
       onExecutionStateChange?.(false);
     };
   }, [onExecutionStateChange]);
-  const [selectedChatModelKey, setSelectedChatModelKeyState] = useState(() => String(initialChatModelKey || '').trim());
+  const [selectedChatModelKey, setSelectedChatModelKeyState] = useState(() => (String(initialChatModelKey || '').trim() || loadPersistedChatModelKey()));
   const [isTranscribingAudio, setIsTranscribingAudio] = useState(false);
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const messagesContainerRef = useRef<HTMLDivElement>(null);
   const currentSessionIdRef = useRef<string | null>(fixedSessionId ?? null);
   const chatModelOptionsRef = useRef<ChatModelOption[]>([]);
-  const selectedChatModelKeyRef = useRef(String(initialChatModelKey || '').trim());
-  const hasManualChatModelSelectionRef = useRef(Boolean(String(initialChatModelKey || '').trim()));
+  const selectedChatModelKeyRef = useRef((String(initialChatModelKey || '').trim() || loadPersistedChatModelKey()));
+  const hasManualChatModelSelectionRef = useRef(Boolean((String(initialChatModelKey || '').trim() || loadPersistedChatModelKey())));
   const chatInstanceIdRef = useRef(
     `chat-${Math.random().toString(36).slice(2, 8)}-${Date.now().toString(36)}`
   );
@@ -2167,7 +2186,7 @@ export function Chat({
   }, [fixedSessionId]);
 
   useEffect(() => {
-    const next = String(initialChatModelKey || '').trim();
+    const next = (String(initialChatModelKey || '').trim() || loadPersistedChatModelKey());
     hasManualChatModelSelectionRef.current = Boolean(next);
     if (!next) {
       if (!selectedChatModelKeyRef.current) return;
@@ -2190,6 +2209,7 @@ export function Chat({
     hasManualChatModelSelectionRef.current = Boolean(next);
     selectedChatModelKeyRef.current = next;
     setSelectedChatModelKeyState(next);
+    persistChatModelKey(next);
     onChatModelKeyChange?.(next);
   }, [onChatModelKeyChange]);
 
